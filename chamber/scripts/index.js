@@ -158,7 +158,7 @@ function displayForecast(data) {
         const forecast = day.forecast;
 
         const forecastCard = document.createElement("article");
-        const forecastDate = document.createElement("h4");
+        const forecastDate = document.createElement("h3");
         const weatherIcon = document.createElement("img");
         const forecastTemp = document.createElement("p");
         const forecastDescription = document.createElement("p");

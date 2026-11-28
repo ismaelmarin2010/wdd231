@@ -12,9 +12,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Roboto:wght@400&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="styles/normalize.css">
-    <link rel="stylesheet" href="styles/base.css">
-    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/normalize.css" defer>
+    <link rel="stylesheet" href="styles/base.css" defer>
+    <link rel="stylesheet" href="styles/larger.css" defer>
 
     <script src="scripts/navigation.js" defer></script>
     <script src="scripts/join.js" defer></script>
@@ -78,7 +78,7 @@
                         Organizational Title
                         <input type="text" id="organization-title" name="organization-title"
                             title="Enter your organizational title. Minimum seven letters, spaces, or hyphens."
-                            autocomplete="organization-title" pattern="[A-Za-z -]{7,}">
+                            autocomplete="organization-title" pattern="[A-Za-z \-]{7,}">
                     </label>
 
                     <label for="email">
@@ -90,7 +90,7 @@
                     <label for="phone">
                         Mobile Phone Number
                         <input type="tel" id="phone" name="phone" title="Enter your mobile phone number"
-                            autocomplete="tel" pattern="\+?[0-9-]{7,20}" required>
+                            autocomplete="tel" pattern="\+?[0-9\-]{7,20}" required>
                     </label>
 
                     <label for="business-name">
