@@ -26,7 +26,7 @@
         content="Explore Cordoba City Chamber of Commerce, your connection to local businesses, networking opportunities, and resources to support business growth.">
     <meta property="og:image"
         content="https://ismaelmarin2010.github.io/wdd231/chamber/images/cordobas-chamber-of-commerce-og.jpg">
-    <meta property="og:url" content="https://ismaelmarin2010.github.io/wdd231/chamber/directory.html">
+    <meta property="og:url" content="https://ismaelmarin2010.github.io/wdd231/chamber/index.html">
 </head>
 
 <body>
@@ -41,7 +41,7 @@
             <ul>
                 <li class="current"><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="directory.html">Directory</a></li>
-                <li><a href="#">Join</a></li>
+                <li><a href="join.html">Join</a></li>
                 <li><a href="#">Discover</a></li>
             </ul>
         </nav>
@@ -49,7 +49,11 @@
 
     <main>
         <div class="index">
-            <img src="images/hero-image-index.jpg" alt="Córdoba City" fetchpriority="high">
+            <img src="images/hero-image-index-1200.jpg" srcset="
+                    images/hero-image-index-412.jpg 412w,
+                    images/hero-image-index-800.jpg 800w,
+                    images/hero-image-index-1200.jpg 1200w" sizes="100vw" alt="Córdoba City" width="1200" height="800"
+                fetchpriority="high">
 
             <h1>Connecting Businesses. Building Opportunities.</h1>
 
@@ -61,7 +65,7 @@
                     explore opportunities in our community.
                 </p>
 
-                <a id="join-button" href="join.html">Become a Member</a>
+                <a id="join-button" class="button button-full" href="join.html">Become a Member</a>
             </article>
         </div>
 
