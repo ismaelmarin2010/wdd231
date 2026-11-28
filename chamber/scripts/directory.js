@@ -61,11 +61,11 @@ const displayCompanies = (companies) => {
         card.appendChild(url);
 
         cards.appendChild(card);
-    }); // end of arrow function and forEach loop
+    });
 }
 
 
-// SORT CARDS
+// Sort Cards
 const gridButton = document.querySelector("#grid");
 const listButton = document.querySelector("#list");
 

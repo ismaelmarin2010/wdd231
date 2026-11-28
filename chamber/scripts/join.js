@@ -48,7 +48,7 @@ if (applicationDetails) {
 
     const params = new URLSearchParams(window.location.search);
 
-    // Display the submitted information
+    // Get the submitted information
     const firstName = params.get("first-name") || "";
     const lastName = params.get("last-name") || "";
     const email = params.get("email") || "";
@@ -56,7 +56,7 @@ if (applicationDetails) {
     const businessName = params.get("business-name") || "";
     const timestamp = params.get("timestamp") || "";
 
-    // Format the timestamp
+    // Get and format the timestamp as in the footer
     let formattedDate = "Not available";
 
     if (timestamp) {
@@ -75,7 +75,7 @@ if (applicationDetails) {
         }
     }
 
-    // Display the submitted information
+    // Display the collected info
     const details = [
         ["First Name", firstName],
         ["Last Name", lastName],
