@@ -52,7 +52,7 @@ header {
     column-gap: 8px;
     background-color: var(--white-color);
 
-    /* Make header stick to the top */
+    /* Header stick the top */
     position: fixed;
     top: 0;
     left: 0;
@@ -174,9 +174,11 @@ main {
 }
 
 .index article {
-    position: relative;
-    width: 100%;
-    padding: 15px;
+    position: absolute;
+    top: 75px;
+    left: 15px;
+    width: calc(100% - 30px);
+    /* padding: 15px; */
     margin: 0;
     text-align: center;
     background-color: var(--secondary-transparent);
@@ -258,7 +260,7 @@ main {
     display: inline-block;
     width: 180px;
     padding: 12px;
-    margin: 10px auto;
+    margin-bottom: 10px;
     background-color: var(--primary-color);
     color: var(--white-color);
     text-decoration: none;
@@ -358,46 +360,6 @@ main {
     color: var(--text-gray);
     text-transform: capitalize;
 }
-
-/* TRIP SECTION
-
-.trip {
-    margin: 50px 0 0 0;
-    background-color: var(--primary-transparent);
-    padding: 20px 20px 30px 20px;
-}
-
-.trip h2,
-.trip p,
-.call-to-action h2,
-.call-to-action p {
-    padding: 0 0 10px 0;
-}
-
-.trip p {
-    display: block;
-}
-
-.trip img {
-    width: 180px;
-    height: auto;
-    border: 1px solid var(--black-color);
-    padding: 2px;
-    box-shadow: 0 0 30px var(--dark-gray);
-    float: right;
-    margin: 0 0 0 1rem;
-}
-
-#trip-img {
-    width: 180px;
-    height: auto;
-    border: 1px solid var(--black-color);
-    padding: 2px;
-    box-shadow: 0 0 30px var(--dark-gray);
-    float: left;
-    margin: .5rem 1.1rem 0 0;
-}
- */
 
 /* CALL TO ACTION */
 

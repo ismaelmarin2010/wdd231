@@ -4,9 +4,21 @@ const navlinks = document.querySelector('#nav-bar');
 
 
 // Toggle the show class off and on
+// navbutton.addEventListener('click', () => {
+//     navbutton.classList.toggle('show');
+//     navlinks.classList.toggle('show');
+// });
 navbutton.addEventListener('click', () => {
     navbutton.classList.toggle('show');
     navlinks.classList.toggle('show');
+
+    const isExpanded = navbutton.classList.contains('show');
+
+    navbutton.setAttribute('aria-expanded', isExpanded);
+    navbutton.setAttribute(
+        'aria-label',
+        isExpanded ? 'Close navigation menu' : 'Open navigation menu'
+    );
 });
 
 // Use of date in the footer..

@@ -31,12 +31,15 @@
 
 <body>
     <header>
-        <img src="images/logo.svg" alt="Site Logo" width="800" height="800">
+        <img src="images/logo.svg" alt="Córdoba Chamber of Commerce logo">
         <span>Córdoba Chamber of Commerce</span>
-        <button id="hamburger-id" class="hamburger-class"></button>
+        <!-- <button id="hamburger-id" class="hamburger-class"></button> -->
+        <button id="hamburger-id" class="hamburger-class" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="nav-bar">
+        </button>
         <nav id="nav-bar" class="navigation">
             <ul>
-                <li class="current"><a href="#">Home</a></li>
+                <li class="current"><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="directory.html">Directory</a></li>
                 <li><a href="#">Join</a></li>
                 <li><a href="#">Discover</a></li>
@@ -51,13 +54,11 @@
             <h1>Connecting Businesses. Building Opportunities.</h1>
 
             <article>
-                <h2>Welcome to the Córdoba City Chamber of Commerce</h2>
+                <h2>Welcome!</h2>
 
                 <p>
                     Discover local businesses, connect with entrepreneurs, and
-                    explore opportunities that strengthen our community.
-                    Together, we support business development and economic growth
-                    across Córdoba.
+                    explore opportunities in our community.
                 </p>
 
                 <a id="join-button" href="join.html">Become a Member</a>

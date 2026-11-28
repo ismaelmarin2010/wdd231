@@ -1,0 +1,7 @@
+Domain Security Checker
+
+Description:
+The website will allow that anyone can know the security score of their domain. It will be achieved by consulting the domain's public DNS records such as SPF, DKIM, DMARC, MX,etc. It will also provide some recommendations to help the people know what could be improved in their domains.
+
+Reason and Purpose:
+I currently work in cybersecurity, helping organizations improve their domain security through the implementation of DMARC policies.This website will help mw improve my web development skills as well as be of help in my work in cybersecurity.
