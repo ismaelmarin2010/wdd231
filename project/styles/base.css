@@ -327,7 +327,7 @@ footer {
     display: inline-block;
     color: #F2994A;
     font-family: 'Roboto Mono', monospace;
-    font-size: 0.65rem;
+    font-size: 0.8rem;
     margin-top: 12px;
 }
 
@@ -373,7 +373,7 @@ footer {
 .placeholder-label {
     color: #F2994A;
     font-family: 'Roboto Mono', monospace;
-    font-size: 0.6rem;
+    font-size: 0.8rem;
     flex-shrink: 0;
 }
 
