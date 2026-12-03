@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain Security Checker | Site Plan</title>
+    <meta name="description"
+        content="Explore the Domain Security Checker project, a tool for evaluating domain security through SPF, DKIM, DMARC, and MX records, with security scores and recommendations.">
+    <meta name="author" content="Ismael Marin">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/siteplan.css">
+
+    <script src="scripts/footer.js" defer></script>
+
+    <!-- <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"> -->
+
+    <!-- <meta property="og:title" content="Site Plan for Ismael Project">
+    <meta property="og:description"
+        content="Check your domain's email security with SPF, DKIM, DMARC, and MX analysis. Get a security score and recommendations to improve protection.">
+    <meta property="og:image"
+        content="https://ismaelmarin2010.github.io/wdd231/project/images/something.jpg">
+    <meta property="og:url" content="https://ismaelmarin2010.github.io/wdd231/project/siteplan.html"> -->
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.jpeg" alt="Domain Security Checker logo">
+        <span>DOMAIN SECURITY CHECKER</span>
+        <!-- <button id="hamburger-id" class="hamburger-class" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="nav-bar">
+        </button>
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Features</a></li>
+                <li class="current"><a href="join.html" aria-current="page">Site Plan</a></li>
+                <li><a href="#">Discover</a></li>
+            </ul>
+        </nav> -->
+    </header>
+
+    <main class="site-plan">
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">WDD 231 / WEB DEVELOPMENT PROJECT</p>
+                <h1>DOMAIN SECURITY CHECKER</h1>
+                <p class="hero-subtitle">
+                    Understand your domain. Improve your security.
+                </p>
+            </div>
+        </section>
+
+        <section class="plan-container">
+
+            <div class="plan-grid">
+                <article class="plan-card">
+                    <div class="card-header">
+                        <span class="card-number">01</span>
+                        <h2>Site Name</h2>
+                    </div>
+
+                    <div class="card-content">
+                        <div class="card-text">
+                            <h3>Domain Security Checker</h3>
+                            <p>
+                                A descriptive name that communicates the
+                                website's main functionality: evaluating
+                                domain security configurations through
+                                publicly available DNS records.
+                            </p>
+                        </div>
+
+                        <div class="card-icon">
+                            DNS
+                        </div>
+                    </div>
+                </article>
+
+                <article class="plan-card" id="purpose">
+                    <div class="card-header">
+                        <span class="card-number">02</span>
+                        <h2>Site Purpose</h2>
+                    </div>
+
+                    <div class="card-content">
+                        <div class="card-text">
+                            <p>
+                                The website will allow users to evaluate
+                                their domain's security by checking public
+                                DNS records, including SPF, DKIM, DMARC,
+                                and MX. It will provide a security score
+                                and recommendations to help identify
+                                configuration weaknesses and potential
+                                improvements.
+                            </p>
+                        </div>
+
+                        <div class="card-icon">
+                            ANALYSIS
+                        </div>
+                    </div>
+                </article>
+
+                <article class="plan-card" id="scenarios">
+                    <div class="card-header">
+                        <span class="card-number">03</span>
+                        <h2>Scenarios</h2>
+                    </div>
+
+                    <div class="card-content">
+                        <ul class="scenario-list">
+                            <li>
+                                How can I check the security configuration
+                                of my domain?
+                            </li>
+                            <li>
+                                What are SPF, DKIM, DMARC, and MX records,
+                                and why are they important?
+                            </li>
+                            <li>
+                                How can I identify and fix weaknesses in
+                                my domain's email security?
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="plan-card">
+                    <div class="card-header">
+                        <span class="card-number">04</span>
+                        <h2>Color Scheme</h2>
+                    </div>
+
+                    <div class="card-content color-content">
+
+                        <div class="color-item">
+                            <span class="color-swatch primary-color"></span>
+                            <div>
+                                <h3>#000000</h3>
+                                <p>Backgrounds and primary surfaces</p>
+                            </div>
+                        </div>
+
+                        <div class="color-item">
+                            <span class="color-swatch secondary-color"></span>
+                            <div>
+                                <h3>#F0F0FA</h3>
+                                <p>Typography and foreground elements</p>
+                            </div>
+                        </div>
+
+                        <div class="color-item">
+                            <span class="color-swatch accent-color"></span>
+                            <div>
+                                <h3>#F2994A</h3>
+                                <p>Buttons, accents and highlights</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="plan-card">
+                    <div class="card-header">
+                        <span class="card-number">05</span>
+                        <h2>Typography</h2>
+                    </div>
+
+                    <div class="card-content typography-content">
+
+                        <div class="font-sample">
+                            <span class="font-example heading-font">Aa</span>
+                            <h3>Barlow Condensed</h3>
+                            <p>Headings and navigation</p>
+                            <span class="font-tag">BOLD / 700</span>
+                        </div>
+
+                        <div class="font-sample">
+                            <span class="font-example body-font">Aa</span>
+                            <h3>Roboto</h3>
+                            <p>Body text and content</p>
+                            <span class="font-tag">REGULAR / 400</span>
+                        </div>
+
+                        <div class="font-sample">
+                            <span class="font-example mono-font">Aa</span>
+                            <h3>Roboto Mono</h3>
+                            <p>DNS records and technical data</p>
+                            <span class="font-tag">MONOSPACE</span>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="plan-card" id="wireframes">
+                    <div class="card-header">
+                        <span class="card-number">06</span>
+                        <h2>Wireframes</h2>
+                    </div>
+
+                    <div class="card-content wireframe-content">
+
+                        <div class="wireframe-slot">
+                            <div class="wireframe-placeholder">
+                                <p class="placeholder-label">MOBILE LAYOUT</p>
+                                <img src="images/mobile.jpeg" alt="Mobile website wireframe">
+                            </div>
+                            <span class="wireframe-caption">MOBILE VIEW</span>
+                        </div>
+
+                        <div class="wireframe-slot">
+                            <div class="wireframe-placeholder desktop-placeholder">
+                                <p class="placeholder-label">DESKTOP LAYOUT</p>
+                                <img src="images/desktop.jpeg" alt="Desktop website wireframe">
+                            </div>
+                            <span class="wireframe-caption">DESKTOP VIEW</span>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+
+
+
+    <footer>
+
+        <div class="footer-info">
+            <p><strong>Domain Security Checker</strong></p>
+            <p>Gral. Paz 79, X5000 Córdoba, Argentina</p>
+            <p>info@cordobacoc.com</p>
+            <p>351 422-9950</p>
+        </div>
+
+        <div class="social">
+            <a href="https://www.whatsapp.com/" target="_blank"><img src="images/whatsapp.svg" alt="whatsapp" width="16"
+                    height="16"></a>
+            <a href="https://github.com/ismaelmarin2010/wdd231" target="_blank"><img src="images/github.svg"
+                    alt="GitHub" width="16" height="16"></a>
+            <a href="https://linkedin.com/in/iamarin" target="_blank"><img src="images/linkedin.svg" alt="Linkedin"
+                    width="16" height="16"></a>
+            <a href="https://x.com/" target="_blank"><img src="images/twitter-x.svg" alt="X twitter" width="16"
+                    height="16"></a>
+        </div>
+
+        <div class="footer-info">
+            <p>WDD231 Web Development Project</p>
+            <p>Ismael Marin</p>
+            <p>&copy;<span id="currentyear"></span> Domain Security Checker</p>
+            <p>Last Modification: <span id="lastModified"></span></p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
