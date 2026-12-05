@@ -33,7 +33,7 @@ const displayLocations = (places) => {
         portrait.setAttribute('alt', `View of ${place.name}`);
         portrait.setAttribute('width', '300');
         portrait.setAttribute('height', '200');
-        portrait.setAttribute('fetchpriority', 'high');
+        portrait.setAttribute('loading', 'lazy');
 
         // Set loading priority for the first two images
         // if (index <= 2) {
