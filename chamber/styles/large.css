@@ -1,0 +1,46 @@
+@media only screen and (min-width: 64.0625rem) {
+
+    /* DISCOVER LAYOUT */
+
+    .discover-layout {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "card-1 card-2"
+            "card-3 card-4"
+            "card-5 card-6"
+            "card-7 card-8";
+        gap: 25px;
+    }
+
+    /* DISCOVER CARDS */
+
+    .discover-card {
+        grid-template-columns: 40% 1fr;
+        grid-template-areas:
+            "title title"
+            "image description"
+            "image address"
+            "button button";
+        column-gap: 15px;
+        row-gap: 10px;
+    }
+
+    .discover-image img {
+        height: 180px;
+    }
+
+    /* IMAGE HOVER EFFECT */
+
+    .discover-image {
+        overflow: hidden;
+    }
+
+    .discover-image img {
+        transition: transform 0.3s ease;
+    }
+
+    .discover-image img:hover {
+        transform: scale(1.05);
+    }
+
+}

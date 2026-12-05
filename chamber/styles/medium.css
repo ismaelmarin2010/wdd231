@@ -1,7 +1,6 @@
-@media only screen and (min-width: 40rem) {
+@media only screen and (min-width: 40.0625rem) {
 
     header {
-        width: 100%;
         max-width: none;
         padding: 0 20px;
     }
@@ -23,6 +22,7 @@
     header {
         width: 100%;
         grid-template-columns: 50px 1fr auto;
+        align-items: end;
     }
 
     header img {
@@ -48,16 +48,32 @@
 
     .navigation {
         display: block;
+        position: static;
+        width: 100%;
+        background-color: transparent;
+        grid-column: 3;
+        justify-self: end;
+        align-self: end;
+        box-shadow: none;
     }
 
     .navigation ul {
         display: flex;
+        width: 100%;
+        align-items: end;
+    }
+
+    .navigation li {
+        flex: 1;
+        text-align: center;
     }
 
     .navigation a {
+        display: block;
         border: none;
+        color: var(--primary-color);
+        text-align: center;
     }
-
 
     /* BUSINESS SPOTLIGHTS */
 
@@ -182,6 +198,25 @@
 
     #application-details {
         grid-template-columns: 1fr 1fr;
+    }
+
+
+
+    /* DISCOVER CARDS */
+
+    .discover-card {
+        grid-template-columns: 40% 1fr;
+        grid-template-areas:
+            "title title"
+            "image description"
+            "image address"
+            "button button";
+        column-gap: 15px;
+        row-gap: 10px;
+    }
+
+    .discover-image img {
+        height: 180px;
     }
 
 }

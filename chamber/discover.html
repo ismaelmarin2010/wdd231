@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cordoba City Chamber of Commerce - Discover</title>
+    <meta name="description"
+        content="Explore Cordoba City Chamber of Commerce, your connection to local businesses, networking opportunities, and resources to support business growth.">
+    <meta name="author" content="Ismael Marin">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Roboto:wght@400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css" defer>
+    <link rel="stylesheet" href="styles/base.css" defer>
+    <link rel="stylesheet" href="styles/medium.css" defer>
+    <link rel="stylesheet" href="styles/large.css" defer>
+
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/discover.js"></script>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+
+    <meta property="og:title" content="Cordoba City Chamber of Commerce - Discover">
+    <meta property="og:description"
+        content="Explore Cordoba City Chamber of Commerce, your connection to local businesses, networking opportunities, and resources to support business growth.">
+    <meta property="og:image"
+        content="https://ismaelmarin2010.github.io/wdd231/chamber/images/cordobas-chamber-of-commerce-og.jpg">
+    <meta property="og:url" content="https://ismaelmarin2010.github.io/wdd231/chamber/discover.html">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Córdoba Chamber of Commerce logo">
+        <span>Córdoba Chamber of Commerce</span>
+        <button id="hamburger-id" class="hamburger-class" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="nav-bar">
+        </button>
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Directory</a></li>
+                <li><a href="join.html">Join</a></li>
+                <li class="current"><a href="discover.html" aria-current="page">Discover</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="join-page">
+
+        <h1>Discover Córdoba</h1>
+        <p class="join-intro">
+            Explore the history, culture, and attractions of our city.
+        </p>
+
+        <div class="visit-message" id="visit-message">
+            <!-- Code from localStorage -->
+        </div>
+
+        <div class="discover-layout" id="discover-layout">
+            <!-- Code from JS -->
+        </div>
+
+
+
+    </main>
+
+    <footer>
+
+        <div class="footer-info">
+            <p><strong>Córdoba Chamber of Commerce</strong></p>
+            <p>Gral. Paz 79, X5000 Córdoba, Argentina</p>
+            <p>info@cordobacoc.com</p>
+            <p>351 422-9950</p>
+        </div>
+
+        <div class="social">
+            <a href="https://www.whatsapp.com/" target="_blank"><img src="images/whatsapp.svg" alt="whatsapp" width="16"
+                    height="16"></a>
+            <a href="https://github.com/ismaelmarin2010/wdd231" target="_blank"><img src="images/github.svg"
+                    alt="GitHub" width="16" height="16"></a>
+            <a href="https://linkedin.com/in/iamarin" target="_blank"><img src="images/linkedin.svg" alt="Linkedin"
+                    width="16" height="16"></a>
+            <a href="https://x.com/" target="_blank"><img src="images/twitter-x.svg" alt="X twitter" width="16"
+                    height="16"></a>
+        </div>
+
+        <div class="footer-info">
+            <p>WDD231 Chamber Project</p>
+            <p>Ismael Marin</p>
+            <p>&copy;<span id="currentyear"></span> Córdoba Chamber of Commerce</p>
+            <p>Last Modification: <span id="lastModified"></span></p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
