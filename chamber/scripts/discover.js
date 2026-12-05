@@ -33,13 +33,14 @@ const displayLocations = (places) => {
         portrait.setAttribute('alt', `View of ${place.name}`);
         portrait.setAttribute('width', '300');
         portrait.setAttribute('height', '200');
+        portrait.setAttribute('loading', 'lazy');
 
         // Set loading priority for the first two images
-        if (index <= 2) {
-            portrait.setAttribute('fetchpriority', 'high');
-        } else {
-            portrait.setAttribute('loading', 'lazy');
-        }
+        // if (index <= 2) {
+        //     portrait.setAttribute('fetchpriority', 'high');
+        // } else {
+        //     portrait.setAttribute('loading', 'lazy');
+        // }
 
         // Append the image to the figure element
         figure.appendChild(portrait);
