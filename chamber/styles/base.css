@@ -120,7 +120,6 @@ header span {
     display: block;
     padding: .8rem 10px;
     color: var(--primary-color);
-    color: var(--light-gray);
     text-decoration: none;
     border-bottom: solid 1px var(--medium-gray);
 }

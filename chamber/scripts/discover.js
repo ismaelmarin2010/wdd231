@@ -52,3 +52,40 @@ const displayLocations = (places) => {
 
 // Display the locations
 displayLocations(places);
+
+
+
+// VISITOR MESSAGE
+
+// Select the div element where the message will be displayed.
+const visitMessage = document.querySelector('#visit-message');
+
+// Get the current date in milliseconds.
+const currentDate = Date.now();
+
+// Get the last visit date stored in localStorage.
+const lastVisit = localStorage.getItem('lastVisit');
+
+// Check if this is the user's first visit.
+if (lastVisit === null) {
+    // Display the welcome message.
+    visitMessage.textContent = 'Welcome! Let us know if you have any questions.';
+} else {
+    // Calculate the time between the current visit and the previous visit.
+    const timeDifference = currentDate - Number(lastVisit);
+
+    // Convert the time difference from milliseconds to whole days.
+    const daysBetweenVisits = Math.floor(timeDifference / (1000 * 60 * 60 * 24));
+
+    // Display the appropriate message depending on the time between visits.
+    if (daysBetweenVisits < 1) {
+        visitMessage.textContent = 'Back so soon! Awesome!';
+    } else if (daysBetweenVisits === 1) {
+        visitMessage.textContent = 'You last visited 1 day ago.';
+    } else {
+        visitMessage.textContent = `You last visited ${daysBetweenVisits} days ago.`;
+    }
+}
+
+// Store the current visit date in localStorage for the next visit.
+localStorage.setItem('lastVisit', currentDate);
