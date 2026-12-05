@@ -34,7 +34,7 @@ const displayLocations = (places) => {
         portrait.setAttribute('width', '300');
         portrait.setAttribute('height', '200');
 
-        // Set loading priority depending on the image position.
+        // Set loading priority for the first two images
         if (index <= 2) {
             portrait.setAttribute('fetchpriority', 'high');
         } else {
