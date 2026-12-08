@@ -1,0 +1,80 @@
+@media only screen and (min-width: 40.0625rem) {
+
+    header {
+        max-width: none;
+        padding: 0 20px;
+    }
+
+    main {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding-top: 80px;
+    }
+
+    footer {
+        width: 100%;
+        max-width: none;
+    }
+
+
+    /* HEADER */
+
+    header {
+        width: 100%;
+        grid-template-columns: 50px 1fr auto;
+        align-items: end;
+    }
+
+    header img {
+        display: block;
+        width: 100%;
+        height: auto;
+        padding: 0 0 .1rem 0;
+    }
+
+    header span {
+        font-size: 1.02rem;
+        color: var(--primary-color);
+        padding: .8rem 10px;
+        text-align: left;
+    }
+
+
+    /* NAVIGATION */
+
+    .hamburger-class {
+        display: none;
+    }
+
+    .navigation {
+        display: block;
+        position: static;
+        width: 100%;
+        background-color: transparent;
+        grid-column: 3;
+        justify-self: end;
+        align-self: end;
+        box-shadow: none;
+    }
+
+    .navigation ul {
+        display: flex;
+        width: 100%;
+        align-items: end;
+    }
+
+    .navigation li {
+        flex: 1;
+        text-align: center;
+    }
+
+    .navigation a {
+        display: block;
+        border: none;
+        color: var(--primary-color);
+        text-align: center;
+    }
+
+
+
+}

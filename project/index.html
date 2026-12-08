@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain Security Checker</title>
+    <meta name="description"
+        content="Evaluate your domain's security by checking public DNS records, including SPF, DKIM, DMARC, and MX.">
+    <meta name="author" content="Ismael Marin">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/index.js" defer></script>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+
+    <meta property="og:title" content="Domain Security Checker">
+    <meta property="og:description"
+        content="Evaluate your domain's security by checking public DNS records, including SPF, DKIM, DMARC, and MX.">
+    <meta property="og:image"
+        content="https://ismaelmarin2010.github.io/wdd231/project/images/domain-security-checker-og.webp">
+    <meta property="og:url" content="https://ismaelmarin2010.github.io/wdd231/project/index.html">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Domain Security Checker logo">
+        <span>DOMAIN SECURITY CHECKER</span>
+        <button id="hamburger-id" class="hamburger-class" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="nav-bar">
+        </button>
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li class="current"><a href="index.html" aria-current="page">DOMAIN SCORE</a></li>
+                <li><a href="analysis.html">ANALYSIS</a></li>
+                <li><a href="contact.html">CONTACT US</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="main-container">
+
+            <!-- DOMAIN CHECKER SECTION -->
+            <section class="domain-checker">
+                <h1>Domain Name</h1>
+                <form id="domain-form">
+                    <label for="domain-input" class="visually-hidden">Enter your domain name</label>
+                    <input type="text" id="domain-input" name="domain" placeholder="domain.com" required>
+                    <button type="submit">Get Score</button>
+                </form>
+            </section>
+
+            <!-- SCORE OVERVIEW SECTION -->
+            <section class="score-overview">
+
+                <div class="score-description" id="score-description">
+                    <h2 id="description-title">About Score</h2>
+                    <p id="description-text">
+                        Evaluate your domain security and discover how well your
+                        email authentication records are configured.
+                    </p>
+                </div>
+
+                <div class="score-cards">
+
+                    <!-- GENERAL SCORE -->
+                    <article class="score-card" id="general-card" data-score="general" tabindex="0">
+                        <h3>General</h3>
+                        <div class="score-value score-placeholder" id="general-score">
+                            <span>--</span>
+                        </div>
+                        <p class="risk-level risk-placeholder" id="general-risk">
+                            Awaiting results
+                        </p>
+                    </article>
+
+                    <!-- SPOOFING SCORE -->
+                    <article class="score-card" id="spoofing-card" data-score="spoofing" tabindex="0">
+                        <h3>Spoofing</h3>
+                        <div class="score-value score-placeholder" id="spoofing-score">
+                            <span>--</span>
+                        </div>
+                        <p class="risk-level risk-placeholder" id="spoofing-risk">
+                            Awaiting results
+                        </p>
+                    </article>
+
+                    <!-- INTERCEPTION SCORE -->
+                    <article class="score-card" id="interception-card" data-score="interception" tabindex="0">
+                        <h3>Interception</h3>
+                        <div class="score-value score-placeholder" id="interception-score">
+                            <span>--</span>
+                        </div>
+                        <p class="risk-level risk-placeholder" id="interception-risk">
+                            Awaiting results
+                        </p>
+                    </article>
+
+                    <!-- INFECTION SCORE -->
+                    <article class="score-card" id="infection-card" data-score="infection" tabindex="0">
+                        <h3>Infection</h3>
+                        <div class="score-value score-placeholder" id="infection-score">
+                            <span>--</span>
+                        </div>
+                        <p class="risk-level risk-placeholder" id="infection-risk">
+                            Awaiting results
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- HELP SECTION -->
+            <section class="help-section">
+                <div class="help-description">
+                    <h2>Need Help?</h2>
+                    <p>
+                        Learn more about domain security or get in touch
+                        with our team for assistance.
+                    </p>
+                </div>
+
+                <div class="help-actions">
+                    <a href="contact.html" class="button-secondary">Contact</a>
+                    <a href="signup.html" class="button-primary">Sign Up</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+
+    <footer>
+        <div class="footer-info">
+            <p>Copyright &copy;<span id="currentyear"></span> Domain Security Checker | <a href="#">Privacy Policy</a>
+            </p>
+            <p>Ismael Marin | Last Modification: <span id="lastModified"></span></p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
