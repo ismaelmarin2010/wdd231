@@ -1,39 +1,22 @@
 @media only screen and (min-width: 40.0625rem) {
 
-    header {
-        max-width: none;
-        padding: 0 20px;
-    }
-
-    main {
-        max-width: 1100px;
-        margin: 0 auto;
-        padding-top: 80px;
-    }
-
-    footer {
-        width: 100%;
-        max-width: none;
-    }
-
 
     /* HEADER */
 
     header {
-        width: 100%;
+        padding: 0 20px;
         grid-template-columns: 50px 1fr auto;
-        align-items: end;
+        align-items: center;
     }
 
     header img {
         display: block;
         width: 100%;
         height: auto;
-        padding: 0 0 .1rem 0;
     }
 
     header span {
-        font-size: 1.02rem;
+        font-size: 1rem;
         color: var(--primary-color);
         padding: .8rem 10px;
         text-align: left;
@@ -53,28 +36,189 @@
         background-color: transparent;
         grid-column: 3;
         justify-self: end;
-        align-self: end;
-        box-shadow: none;
+        align-self: center;
+        border: none;
     }
 
     .navigation ul {
         display: flex;
         width: 100%;
-        align-items: end;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 5px;
     }
 
     .navigation li {
-        flex: 1;
+        flex: 0 0 auto;
         text-align: center;
     }
 
     .navigation a {
         display: block;
+        align-items: center;
+        justify-content: center;
+        min-height: 55px;
+        padding: 1rem 12px;
         border: none;
         color: var(--primary-color);
         text-align: center;
+        font-size: 1rem;
+        white-space: nowrap;
+    }
+
+    .navigation li.current {
+        background-color: var(--card-header-color);
+        border-left: none;
+        border-bottom: none;
+    }
+
+    .navigation a:hover {
+        background-color: var(--accent-color);
+        color: var(--background-color);
     }
 
 
+    /* MAIN */
+
+    main {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding-top: 80px;
+    }
+
+    .main-container {
+        padding: 30px;
+    }
+
+
+    /* DOMAIN CHECKER */
+
+    .domain-checker {
+        padding: 45px 30px;
+        margin-bottom: 40px;
+    }
+
+    .domain-checker h1 {
+        font-size: 3rem;
+    }
+
+    #domain-form {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    #domain-input {
+        flex: 1;
+    }
+
+    #domain-form button {
+        white-space: nowrap;
+    }
+
+
+    /* SCORE OVERVIEW */
+
+    .score-overview {
+        grid-template-areas:
+            "cards"
+            "description";
+        gap: 20px;
+    }
+
+
+    /* SCORE CARDS */
+
+    .score-cards {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+    }
+
+    .score-card {
+        min-height: 220px;
+        padding: 20px 8px;
+    }
+
+    .score-card h3 {
+        font-size: 1.25rem;
+    }
+
+    .score-value {
+        width: 70px;
+        /* height: 70px; */
+        font-size: 1.5rem;
+    }
+
+    .risk-level {
+        font-size: 0.7rem;
+    }
+
+
+    /* DESCRIPTION */
+
+    .score-description {
+        padding: 30px;
+    }
+
+
+    /* HELP SECTION */
+
+    .help-section {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 35px;
+    }
+
+    .help-description {
+        flex: 1;
+    }
+
+    .help-actions {
+        justify-content: flex-end;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+        width: 100%;
+    }
+
+    /* ANALYSIS SECTIONS */
+
+    .analysis-section {
+        margin-bottom: 40px;
+    }
+
+    .section-heading {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+        padding: 30px;
+    }
+
+    .section-heading>div {
+        flex: 1;
+    }
+
+    .section-description {
+        flex: 1;
+        max-width: 450px;
+    }
+
+    .record-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .record-card {
+        padding: 20px;
+    }
+
+    .record-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
 
 }

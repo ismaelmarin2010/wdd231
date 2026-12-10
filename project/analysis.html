@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain Security Checker</title>
+    <meta name="description"
+        content="Evaluate your domain's security by checking public DNS records, including SPF, DKIM, DMARC, and MX.">
+    <meta name="author" content="Ismael Marin">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/analysis.js"></script>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+
+    <meta property="og:title" content="Domain Security Checker">
+    <meta property="og:description"
+        content="Evaluate your domain's security by checking public DNS records, including SPF, DKIM, DMARC, and MX.">
+    <meta property="og:image"
+        content="https://ismaelmarin2010.github.io/wdd231/project/images/domain-security-checker-og.webp">
+    <meta property="og:url" content="https://ismaelmarin2010.github.io/wdd231/project/index.html">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/logo.svg" alt="Domain Security Checker logo">
+        <span>DOMAIN SECURITY CHECKER</span>
+
+        <button id="hamburger-id" class="hamburger-class" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="nav-bar">
+        </button>
+
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li>
+                    <a href="index.html">DOMAIN SCORE</a>
+                </li>
+                <li class="current"><a href="analysis.html" aria-current="page">ANALYSIS</a></li>
+                <li><a href="contact.html">CONTACT US</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="main-container">
+
+            <!-- FIRST SECTION: DOMAIN -->
+
+            <section class="domain-checker">
+
+                <h1>Domain Security Analysis</h1>
+
+                <p class="domain-description">
+                    Review your domain security configuration and identify
+                    potential vulnerabilities across multiple security layers.
+                </p>
+
+                <form id="domain-form">
+
+                    <label for="domain-input" class="visually-hidden">
+                        Enter your domain name
+                    </label>
+
+                    <input type="text" id="domain-input" name="domain" placeholder="domain.com" required>
+
+                    <button type="submit">Analyze Domain</button>
+
+                </form>
+
+                <p id="analysis-message" class="analysis-message" aria-live="polite"></p>
+
+            </section>
+
+
+            <!-- SECOND SECTION: SPOOFING -->
+
+            <section class="analysis-section" id="spoofing-section">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="eyebrow">01 / EMAIL AUTHENTICATION</p>
+                        <h2>Spoofing</h2>
+                    </div>
+
+                    <p class="section-description">
+                        Evaluate the records responsible for protecting
+                        your domain against email impersonation.
+                    </p>
+
+                </div>
+
+
+                <div class="record-grid">
+
+                    <!-- DMARC -->
+
+                    <article class="record-card" id="dmarc-card">
+
+                        <div class="record-header">
+                            <h3>DMARC</h3>
+                            <span class="record-status status-placeholder" id="dmarc-status">Awaiting analysis</span>
+                        </div>
+
+                        <div class="record-details">
+
+                            <div class="record-detail">
+                                <span>Policy</span>
+                                <strong id="dmarc-policy">--</strong>
+                            </div>
+
+                            <div class="record-detail">
+                                <span>Enforcement</span>
+                                <strong id="dmarc-enforcement">--</strong>
+                            </div>
+
+                            <div class="record-detail">
+                                <span>Reporting Address</span>
+                                <strong id="dmarc-reporting">--</strong>
+                            </div>
+
+                            <div class="record-detail">
+                                <span>Failure Reporting</span>
+                                <strong id="dmarc-failure">--</strong>
+                            </div>
+
+                        </div>
+
+                        <div class="record-value">
+                            <span>DNS RECORD</span>
+                            <code id="dmarc-record">
+                                Awaiting DNS lookup...
+                            </code>
+                        </div>
+
+                    </article>
+
+
+                    <!-- SPF -->
+
+                    <article class="record-card" id="spf-card">
+
+                        <div class="record-header">
+                            <h3>SPF</h3>
+                            <span class="record-status status-placeholder" id="spf-status">Awaiting analysis</span>
+                        </div>
+
+                        <div class="record-details">
+
+                            <div class="record-detail">
+                                <span>DNS Lookups</span>
+                                <strong id="spf-lookups">--</strong>
+                            </div>
+
+                            <div class="record-detail">
+                                <span>Policy Qualifier</span>
+                                <strong id="spf-policy">--</strong>
+                            </div>
+
+                            <div class="record-detail">
+                                <span>Mechanisms</span>
+                                <strong id="spf-mechanisms">--</strong>
+                            </div>
+
+                        </div>
+
+                        <div class="record-value">
+                            <span>DNS RECORD</span>
+                            <code id="spf-record">
+                                Awaiting DNS lookup...
+                            </code>
+                        </div>
+
+                    </article>
+
+
+                    <!-- DKIM -->
+
+                    <article class="record-card" id="dkim-card">
+
+                        <div class="record-header">
+                            <h3>DKIM</h3>
+                            <span class="record-status status-placeholder" id="dkim-status">Awaiting analysis</span>
+                        </div>
+
+                        <div class="record-details">
+
+                            <div class="record-detail">
+                                <span>Known Keys</span>
+                                <strong id="dkim-keys">--</strong>
+                            </div>
+
+                            <div class="record-detail">
+                                <span>Key Strength</span>
+                                <strong id="dkim-strength">--</strong>
+                            </div>
+
+                        </div>
+
+                        <div class="record-value">
+                            <span>DNS RECORD</span>
+                            <code id="dkim-record">
+                                Awaiting DNS lookup...
+                            </code>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- THIRD SECTION: INTERCEPTION -->
+
+            <section class="analysis-section" id="interception-section">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="eyebrow">02 / TRANSPORT SECURITY</p>
+                        <h2>Interception</h2>
+                    </div>
+
+                    <p class="section-description">
+                        Evaluate your domain's email transport security
+                        and protection against message interception.
+                    </p>
+
+                </div>
+
+
+                <div class="record-grid">
+
+                    <!-- TLS REPORTING -->
+
+                    <article class="record-card" id="tls-card">
+
+                        <div class="record-header">
+                            <h3>TLS-RPT</h3>
+                            <span class="record-status status-placeholder" id="tls-status">Awaiting analysis</span>
+                        </div>
+
+                        <div class="record-details">
+
+                            <div class="record-detail">
+                                <span>Reporting Address</span>
+                                <strong id="tls-reporting">--</strong>
+                            </div>
+
+                        </div>
+
+                        <div class="record-value">
+                            <span>DNS RECORD</span>
+                            <code id="tls-record">
+                                Awaiting DNS lookup...
+                            </code>
+                        </div>
+
+                    </article>
+
+
+                    <!-- MTA-STS -->
+
+                    <article class="record-card" id="mta-card">
+
+                        <div class="record-header">
+                            <h3>MTA-STS</h3>
+                            <span class="record-status status-placeholder" id="mta-status">Awaiting analysis</span>
+                        </div>
+
+                        <div class="record-details">
+
+                            <div class="record-detail">
+                                <span>Policy Mode</span>
+                                <strong id="mta-mode">--</strong>
+                            </div>
+
+                            <div class="record-detail">
+                                <span>Maximum Age</span>
+                                <strong id="mta-age">--</strong>
+                            </div>
+
+                            <div class="record-detail">
+                                <span>Policy Version</span>
+                                <strong id="mta-version">--</strong>
+                            </div>
+
+                        </div>
+
+                        <div class="record-value">
+                            <span>DNS RECORD</span>
+                            <code id="mta-record">
+                                Awaiting DNS lookup...
+                            </code>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOURTH SECTION: INFECTION -->
+
+            <section class="analysis-section" id="infection-section">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="eyebrow">03 / THREAT DETECTION</p>
+                        <h2>Infection</h2>
+                    </div>
+
+                    <p class="section-description">
+                        Check whether your domain is associated with
+                        malicious content, malware, or other security threats.
+                    </p>
+
+                </div>
+
+
+                <article class="record-card infection-card" id="infection-card">
+
+                    <div class="record-header">
+
+                        <h3>Malware Scan</h3>
+
+                        <span class="record-status status-placeholder" id="infection-status">Awaiting analysis</span>
+
+                    </div>
+
+                    <div class="record-details">
+
+                        <div class="record-detail">
+                            <span>Scan Status</span>
+                            <strong id="infection-scan-status">--</strong>
+                        </div>
+
+                        <div class="record-detail">
+                            <span>Threat Detection</span>
+                            <strong id="infection-threats">--</strong>
+                        </div>
+
+                        <div class="record-detail">
+                            <span>Last Scan</span>
+                            <strong id="infection-date">--</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="record-value">
+                        <span>SCAN DETAILS</span>
+                        <code id="infection-details">
+                            Awaiting security scan...
+                        </code>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- FIFTH SECTION: HELP -->
+
+            <section class="help-section">
+
+                <div class="help-description">
+
+                    <h2>Need Help?</h2>
+
+                    <p>
+                        Learn more about domain security or get in touch
+                        with our team for assistance.
+                    </p>
+
+                </div>
+
+                <div class="help-actions">
+
+                    <a href="contact.html" class="button-secondary">
+                        Contact Us!
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+
+    <footer>
+
+        <div class="footer-info">
+
+            <p>
+                Copyright &copy;<span id="currentyear"></span>
+                Domain Security Checker |
+                <a href="#">Video Explanation</a>
+            </p>
+
+            <p>
+                Ismael Marin |
+                Last Modification: <span id="lastModified"></span>
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

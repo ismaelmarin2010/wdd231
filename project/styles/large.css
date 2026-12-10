@@ -1,7 +1,145 @@
 @media only screen and (min-width: 64.0625rem) {
 
-    /* DISCOVER LAYOUT */
+    /* NAVIGATION */
+    .navigation a {
+        font-size: 1.4rem;
+        min-height: 63px;
+    }
+
+    header span {
+        font-size: 1.5rem;
+    }
 
 
+    /* MAIN */
+
+    .main-container {
+        padding: 40px 35px;
+    }
+
+
+    /* DOMAIN CHECKER */
+
+    .domain-checker {
+        padding: 55px 40px;
+        margin-bottom: 45px;
+    }
+
+    .domain-checker h1 {
+        font-size: 3.5rem;
+    }
+
+    .domain-description {
+        max-width: 750px;
+    }
+
+
+    /* SCORE OVERVIEW */
+
+    .score-overview {
+        grid-template-columns: 1fr 2.5fr;
+        grid-template-areas: "description cards";
+        align-items: stretch;
+        gap: 25px;
+        margin-bottom: 45px;
+    }
+
+
+    /* DESCRIPTION */
+
+    .score-description {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 30px;
+    }
+
+    .score-description h2 {
+        font-size: 2.5rem;
+    }
+
+
+    /* SCORE CARDS */
+
+    .score-cards {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+    }
+
+    .score-card {
+        min-height: 240px;
+        padding: 25px 12px;
+    }
+
+    .score-card h3 {
+        font-size: 1.5rem;
+    }
+
+    .score-value {
+        width: 85px;
+        /* height: 85px; */
+        font-size: 1.8rem;
+    }
+
+    .risk-level {
+        font-size: 0.8rem;
+    }
+
+
+    /* HELP SECTION */
+
+    .help-section {
+        padding: 40px;
+    }
+
+    .help-description h2 {
+        font-size: 2.5rem;
+    }
+
+    /* ANALYSIS SECTIONS */
+
+    .analysis-section {
+        margin-bottom: 45px;
+    }
+
+    .section-heading {
+        padding: 35px 40px;
+    }
+
+    .section-heading h2 {
+        font-size: 2.8rem;
+    }
+
+    .record-grid {
+        gap: 20px;
+    }
+
+    #spoofing-section .record-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    #interception-section .record-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .record-card {
+        padding: 25px;
+    }
+
+    .record-header h3 {
+        font-size: 1.8rem;
+    }
+
+    .record-details {
+        gap: 20px;
+    }
+
+    .record-detail strong {
+        font-size: 0.9rem;
+    }
+
+    .record-value {
+        min-height: 100px;
+    }
 
 }

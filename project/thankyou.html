@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain Security Checker - Thank You</title>
+    <meta name="description"
+        content="Thank you for contacting Domain Security Checker. Our team will get in touch with you within the next 1 business day.">
+    <meta name="author" content="Ismael Marin">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/contact.js" defer></script>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+
+    <meta property="og:title" content="Domain Security Checker - Thank You">
+    <meta property="og:description" content="Thank you for contacting Domain Security Checker.">
+    <meta property="og:image"
+        content="https://ismaelmarin2010.github.io/wdd231/project/images/domain-security-checker-og.webp">
+    <meta property="og:url" content="https://ismaelmarin2010.github.io/wdd231/project/thankyou.html">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/logo.svg" alt="Domain Security Checker logo">
+        <span>DOMAIN SECURITY CHECKER</span>
+
+        <button id="hamburger-id" class="hamburger-class" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="nav-bar">
+        </button>
+
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li>
+                    <a href="index.html">DOMAIN SCORE</a>
+                </li>
+                <li><a href="analysis.html">ANALYSIS</a></li>
+                <li class="current">
+                    <a href="contact.html" aria-current="page">CONTACT US</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="main-container">
+
+            <section class="thankyou-content">
+
+                <h1>Thank You, <span id="contact-name"></span>!</h1>
+
+                <p id="thankyou-message">
+                    Your message has been successfully submitted.
+                    Our team will contact you within the next 1 business day.
+                </p>
+
+                <h2>Contact Information</h2>
+
+                <div id="contact-details"></div>
+
+                <a href="index.html" class="button-secondary">
+                    Back to Home
+                </a>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-info">
+
+            <p>
+                Copyright &copy;<span id="currentyear"></span>
+                Domain Security Checker |
+                <a href="#">Privacy Policy</a>
+            </p>
+
+            <p>
+                Ismael Marin |
+                Last Modification: <span id="lastModified"></span>
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
